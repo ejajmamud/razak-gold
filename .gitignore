@@ -1,0 +1,23 @@
+wp-config.php
+
+# Local backups and generated packages
+*.zip
+*.sql
+_*
+razak_live_package_*/
+
+# Local/server logs
+error_log
+admin/error_log
+admin/error_log.old
+.htaccess.bk
+
+# Runtime caches
+admin/xau_price_cache.txt
+wp-content/cache/
+wp-content/litespeed/
+wp-content/uploads/wpcode/cache/
+
+# Windows noise
+Thumbs.db
+Desktop.ini

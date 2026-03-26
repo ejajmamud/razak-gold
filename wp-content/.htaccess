@@ -1,0 +1,9 @@
+
+# BEGIN All_404_marker_comment_image
+RewriteOptions inherit
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} !-f
+RewriteRule \.(gif|jpe?g|png|bmp) https://razak.com.my/wp-content/uploads/2021/01/AbdulRazakLogo1-white-landscape-150x150.jpg [NC,L]
+</IfModule>
+# END All_404_marker_comment_image

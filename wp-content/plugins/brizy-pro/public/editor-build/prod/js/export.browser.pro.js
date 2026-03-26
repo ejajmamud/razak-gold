@@ -1,0 +1,259 @@
+(()=>{"use strict";var e={},t={};function s(o){var l=t[o];if(void 0!==l)return l.exports;var a=t[o]={exports:{}};return e[o](a,a.exports,s),a.exports}s.d=(e,t)=>{for(var o in t)s.o(t,o)&&!s.o(e,o)&&Object.defineProperty(e,o,{enumerable:!0,get:t[o]})},s.g=(()=>{if("object"==typeof globalThis)return globalThis;try{return this||Function("return this")()}catch(e){if("object"==typeof window)return window}})(),s.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),s.r=e=>{"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},s.rv=()=>"1.7.5",s.ruid="bundler=rspack@1.7.5";var o={};s.r(o),s.d(o,{getItems:()=>eb});var l={};s.r(l),s.d(l,{getItems:()=>eg});var a={};s.r(a),s.d(a,{getItems:()=>ey});var i={};s.r(i),s.d(i,{getItems:()=>eS});var r={};s.r(r),s.d(r,{getItems:()=>eu});var n={};s.r(n),s.d(n,{getItems:()=>em});var p={};s.r(p),s.d(p,{getItems:()=>ez});var d={};s.r(d),s.d(d,{getItems:()=>ev});var c={};s.r(c),s.d(c,{getItems:()=>eC});var b={};s.r(b),s.d(b,{getItems:()=>eh});var g={};s.r(g),s.d(g,{getItems:()=>ef});var y={};s.r(y),s.d(y,{getItems:()=>eT});var S={};s.r(S),s.d(S,{getItems:()=>e_});var u={};s.r(u),s.d(u,{getItems:()=>ek});var m={};s.r(m),s.d(m,{getItems:()=>eB});var z={};s.r(z),s.d(z,{getItems:()=>eA});var v={};s.r(v),s.d(v,{getItems:()=>e$});var C={};s.r(C),s.d(C,{getItems:()=>ew});var h={};s.r(h),s.d(h,{getItems:()=>eI});var f={};s.r(f),s.d(f,{getItems:()=>eM});var T={};s.r(T),s.d(T,{getItems:()=>eP});var _={};s.r(_),s.d(_,{getItems:()=>eE});var k={};s.r(k),s.d(k,{getItems:()=>eY});var B={};s.r(B),s.d(B,{getItems:()=>eF});var A={};s.r(A),s.d(A,{getItems:()=>ex});var $={};s.r($),s.d($,{getItems:()=>eU});var w={};s.r(w),s.d(w,{getItems:()=>eO});var I={};s.r(I),s.d(I,{getItems:()=>eR});var M={};s.r(M),s.d(M,{getItems:()=>eW});var P={};s.r(P),s.d(P,{getItems:()=>eG});var E={};s.r(E),s.d(E,{getItems:()=>eL});var Y={};s.r(Y),s.d(Y,{getItems:()=>ej});var F={};s.r(F),s.d(F,{getItems:()=>eH});var x={};s.r(x),s.d(x,{getItems:()=>eV});var U={};s.r(U),s.d(U,{getItems:()=>eD});var O={};s.r(O),s.d(O,{getItems:()=>eZ});var R={};s.r(R),s.d(R,{getItems:()=>eq});var W={};s.r(W),s.d(W,{getItems:()=>eJ});var G={};s.r(G),s.d(G,{getItems:()=>eK});var L={};s.r(L),s.d(L,{getItems:()=>eN});var j={};s.r(j),s.d(j,{getItems:()=>eQ});var H={};s.r(H),s.d(H,{getItems:()=>eX});var V={};s.r(V),s.d(V,{getItems:()=>e5});var D={};s.r(D),s.d(D,{getItems:()=>e4});var Z={};s.r(Z),s.d(Z,{getItems:()=>e0});var q={};s.r(q),s.d(q,{getItems:()=>e1});var J={};s.r(J),s.d(J,{getItems:()=>e2});var K={};s.r(K),s.d(K,{getItems:()=>e3});var N={};s.r(N),s.d(N,{getItems:()=>e7});var Q={};s.r(Q),s.d(Q,{getItems:()=>e6});var X={};s.r(X),s.d(X,{getItems:()=>e9});var ee={};s.r(ee),s.d(ee,{getItems:()=>e8});var et={};s.r(et),s.d(et,{getItems:()=>te});var es={};s.r(es),s.d(es,{getItems:()=>tt});var eo={};s.r(eo),s.d(eo,{getItems:()=>ts});var el={};s.r(el),s.d(el,{getItems:()=>to});var ea={};s.r(ea),s.d(ea,{getItems:()=>tl});var ei={};s.r(ei),s.d(ei,{getItems:()=>ta});var er={};s.r(er),s.d(er,{getItems:()=>ti});var en={};s.r(en),s.d(en,{getItems:()=>tr});var ep={};s.r(ep),s.d(ep,{getItems:()=>tn});var ed={};s.r(ed),s.d(ed,{getItems:()=>tp});var ec={};s.r(ec),s.d(ec,{getItems:()=>td});let eb=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]};function eg(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let ey=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},eS=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:100,display:"block",helper:{content:`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`},placeholder:e("element { CSS goes here }")}]}]}]}]}]};function eu(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let em=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},ez=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},ev=({device:e})=>{let{t}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",options:[{id:"settingsTabs",type:"tabs",tabs:[{id:"moreSettingsAdvanced",options:[{id:"customCSS",label:t("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${t("CSS goes here")} }`}]}]}]},{id:"effects",options:[{id:"tabs",type:"tabs",tabs:[{id:"scroll",label:t("Scroll"),options:[{id:"motion",type:"motion",position:10,config:{disabled:"desktop"===e?void 0:["mouseTrack","mouseTilt"]}}]}]}]}]}]};function eC({device:e}){let{t}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",options:[{id:"tabs",type:"tabs",config:{align:"start"},tabs:[{id:"settingsStyling",label:t("Styling"),icon:"nc-styling",options:[]},{id:"moreSettingsAdvanced",label:t("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:t("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${t("CSS goes here")} }`}]}]}]},{id:"effects",options:[{id:"tabs",type:"tabs",tabs:[{id:"scroll",label:t("Scroll"),options:[{id:"motion",type:"motion",position:10,config:{disabled:"desktop"===e?void 0:["mouseTrack","mouseTilt"]}}]}]}]}]}]}function eh(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function ef(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let eT=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},e_=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},ek=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},eB=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]};function eA(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let e$=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]};function ew(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"settingsStyling",label:e("Basic"),icon:"nc-styling"},{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eI(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let eM=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},eP=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},eE=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">${e("element")}</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">${e("element .child-element")}</span> {...}
+</p>`})()},placeholder:e("element { CSS goes here }")}]}]}]}]}]},eY=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]};function eF(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function ex({device:e}){let{t}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:t("Styling"),label:t("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:t("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:t("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${t("CSS goes here")} }`}]}]}]},{id:"effects",options:[{id:"tabs",type:"tabs",tabs:[{id:"scroll",label:t("Scroll"),options:[{id:"motion",type:"motion",position:10,config:{disabled:"desktop"===e?void 0:["mouseTrack","mouseTilt"]}}]}]}]}]}]}function eU(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eO(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eR(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eW(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eG({context:e}){let{t,utils:{getDynamicContentOption:o,DCTypes:l}}=s.g.Brizy,a=o({options:e.dynamicContent.config,type:l.richText});return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:t("Styling"),label:t("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:t("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:t("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${t("CSS goes here")} }`},{id:"customAttributes",label:t("Custom Attributes"),type:"codeMirror",position:50,placeholder:'key1:"value1"\nkey2:"value2"',display:"block",helper:{content:t("Set your custom attribute for wrapper element. Each attribute in a separate line. Separate attribute key from the value using : character.")},population:a}]}]}]}]}]}function eL(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`},{id:"customAttributes",label:e("Custom Attributes"),type:"codeMirror",position:50,placeholder:'key1:"value1"\nkey2:"value2"',display:"block",helper:{content:e("Set your custom attribute for wrapper element. Each attribute in a separate line. Separate attribute key from the value using : character.")}}]}]}]}function ej(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eH(){let{t:e}=s.g.Brizy;return[{id:"settingsTabs",type:"tabs",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}function eV(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let eD=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:100,display:"block",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:"element { CSS goes here }"}]}]}]}]}]};function eZ(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let eq=()=>{let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]},eJ=({device:e})=>{let{t}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:t("Styling"),label:t("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},devices:"desktop",tabs:[{id:"moreSettingsTransform",label:t("Transform"),icon:"nc-cog",position:110,options:[{id:"transform",type:"transform"}]}]},{id:"settingsTabsResponsive",type:"tabs",config:{align:"start"},devices:"responsive",tabs:[{id:"moreSettingsTransform",label:t("Transform"),icon:"nc-cog",options:[{id:"transform",type:"transform",position:20}]}]}]},{id:"effects",label:t("Effects"),options:[{id:"tabs",type:"tabs",tabs:[{id:"scroll",label:t("Scroll"),options:[{id:"motion",type:"motion",position:10,config:{disabled:"desktop"===e?void 0:["mouseTrack","mouseTilt"]}}]}]}]}]}]};function eK(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eN(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Basic"),label:e("Basic"),options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function eQ(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",options:[{id:"settingsTabs",type:"tabs",config:{align:"start"},tabs:[{id:"moreSettingsAdvanced",label:e("Advanced"),icon:"nc-cog",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}function eX(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",tabs:[{id:"moreSettingsAdvanced",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function e5(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",tabs:[{id:"moreSettingsAdvanced",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}function e4(){let{t:e}=s.g.Brizy;return[{id:"sidebarTabs",type:"sidebarTabs",tabs:[{id:"styles",title:e("Styling"),label:e("Styling"),options:[{id:"settingsTabs",type:"tabs",tabs:[{id:"moreSettingsAdvanced",options:[{id:"customCSS",label:e("Custom CSS"),type:"codeMirror",position:45,display:"block",devices:"desktop",helper:{content:(()=>{let{t:e}=s.g.Brizy;return`
+<p class="brz-p">${e("You can use the following selectors to create targeted CSS.")}</p>
+<p class="brz-p">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element</span> {...}
+  <br class="brz-br">
+  <span class="brz-span brz-ed-tooltip__overlay-code">element .child-element</span> {...}
+</p>`})()},placeholder:`element { ${e("CSS goes here")} }`}]}]}]}]}]}let e0=({v:e,component:t,editorMode:o})=>{let{t:l,utils:{context:{isPopup:a,isStory:i},getEnabledLinkOptions:r}}=s.g.Brizy,n=a(o),p=!!(t.props.meta&&t.props.meta.sectionPopup2),{linkUpload:d,linkAction:c}=r(t.getGlobalConfig()),b="on"!==e.enableTooltip,g=t.props.renderer?.disableTooltip||i(o);return[{id:"toolbarCurrentShortcode",type:"popover",options:[{id:"currentShortcodeTabs",type:"tabs",tabs:[{id:"buttonTooltip",label:l("Tooltip"),options:[{id:"enableTooltip",label:l("Enable Tooltip"),type:"switch",devices:"desktop",disabled:g},{id:"tooltipText",label:l("Text"),disabled:b,type:"textarea",placeholder:l("Paste your text here"),devices:"desktop",config:{lines:3}},{id:"tooltipTriggerClick",label:l("Enable on Click"),helper:{content:l("Enable tooltip on click instead of hover")},type:"switch",disabled:b,devices:"desktop"}]}]}]},{id:"toolbarLink",type:"popover",options:[{id:"linkType",type:"tabs",config:{saveTab:!0},tabs:[{id:"upload",label:l("File"),options:[{id:"linkUpload",label:l("File"),type:"fileUpload",disabled:!d}]},{id:"action",label:l("Action"),options:[{id:"actionClosePopup",label:l("Close Popup"),type:"switch",devices:"desktop",disabled:!(p||n)||!c}]}]}]}]};function e1({component:e,editorMode:t,v:o}){let{t:l,utils:{context:{isPopup:a,isStory:i},getEnabledLinkOptions:r}}=s.g.Brizy,n=!!(e.props.meta&&e.props.meta.sectionPopup2),p=i(t),d="on"===o.enableTooltip,{linkUpload:c,linkAction:b}=r(e.getGlobalConfig()),g=!d||p;return[{id:"toolbarCurrentShortcode",type:"popover",options:[{id:"currentShortcodeTabs",type:"tabs",tabs:[{id:"iconTooltip",label:l("Tooltip"),options:[{id:"enableTooltip",label:l("Enable Tooltip"),type:"switch",devices:"desktop",disabled:p},{id:"tooltipText",label:l("Text"),devices:"desktop",disabled:g,type:"textarea",placeholder:l("Paste your text here"),config:{lines:3}},{id:"tooltipTriggerClick",label:l("Enable on Click"),devices:"desktop",helper:{content:l("Enable tooltip on click instead of hover")},type:"switch",disabled:g}]}]}]},{id:"toolbarLink",type:"popover",options:[{id:"linkType",type:"tabs",config:{saveTab:!0},tabs:[{id:"upload",label:l("File"),options:[{id:"linkUpload",label:l("File"),type:"fileUpload",disabled:!c}]},{id:"action",label:l("Action"),options:[{id:"actionClosePopup",label:l("Close Popup"),type:"switch",devices:"desktop",disabled:!(n||a(t))||!b}]}]}]},{id:"advancedSettings",devices:"desktop",type:"advancedSettings",roles:["admin"],position:110,title:l("Settings")}]}let e2=({v:e,component:t,editorMode:o})=>{let{t:l,utils:{context:{isPopup:a,isStory:i},stateMode:{NORMAL:r,HOVER:n},getEnabledLinkOptions:p}}=s.g.Brizy,d=!!t.props.meta.sectionPopup2,c=i(o),{linkUpload:b,linkAction:g}=p(t.getGlobalConfig()),y="off"===e.enableTooltip||c;return[{id:"toolbarImage",type:"popover",options:[{id:"media",type:"tabs",tabs:[{id:"tabFilters",label:l("Filters"),options:[{id:"image",type:"filters",states:[r,n]}]},{id:"imageTooltip",label:l("Tooltip"),position:120,options:[{id:"enableTooltip",label:l("Enable Tooltip"),type:"switch",devices:"desktop",disabled:c},{id:"tooltipText",label:l("Text"),disabled:y,type:"textarea",placeholder:l("Paste your text here"),devices:"desktop",config:{lines:3}},{id:"tooltipTriggerClick",label:l("Enable on Click"),helper:{content:l("Enable tooltip on click instead of hover")},type:"switch",disabled:y,devices:"desktop"}]}]}]},{id:"toolbarLink",type:"popover",options:[{id:"linkType",type:"tabs",tabs:[{id:"upload",label:l("File"),options:[{id:"linkUpload",label:l("File"),type:"fileUpload",disabled:c||!b,devices:"desktop"}]},{id:"action",label:l("Action"),options:[{id:"actionClosePopup",label:l("Close Popup"),type:"switch",devices:"desktop",disabled:!(d||a(o))||!g}]}]}]}]},e3=()=>{let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"tabCurrentElementFilter",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o],selector:"{{WRAPPER}}:hover .brz-iframe, {{WRAPPER}}:hover .brz-video__cover:before, {{WRAPPER}}:hover.brz-custom-video video, {{WRAPPER}}:hover .brz-video__cover::before"}]}]}]}]},e7=({v:e,device:t,component:o})=>{let{t:l,utils:{defaultValueValue:a,isBackgroundPointerEnabled:i}}=s.g.Brizy,r=s=>a({v:e,key:s,device:t}),n="soundcloud"===r("type"),p=i(o.getGlobalConfig(),"audio"),d=o.getGlobalConfig().elements?.audio,c=d?.disableSelectType;return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"tabCurrentElementUpload",label:l("Audio"),options:[{id:"type",label:l("Audio"),type:"select",devices:"desktop",position:20,choices:[{value:"soundcloud",title:l("SoundCloud")},{value:"custom",title:l("Custom")}],disabled:c},{id:"audio",type:"fileUpload",label:l("File"),config:{allowedExtensions:[".mp3",".ogg",".wav"]},devices:"desktop",disabled:n},{id:"groupIconSize",type:"group",disabled:n,options:[{id:"iconSize",label:l("Icons"),type:"radioGroup",devices:"desktop",choices:[{value:"small",icon:"nc-16"},{value:"medium",icon:"nc-24"},{value:"large",icon:"nc-32"},{value:"custom",icon:"nc-more"}]},{id:"iconCustomSize",type:"slider",disabled:"custom"!==r("iconSize"),config:{min:1,max:100,units:[{title:"px",value:"px"}]}}]},{id:"loop",label:l("Loop"),type:"switch",devices:"desktop",disabled:n}]},{id:"tabCurrentElementCover",label:l("Cover"),devices:"desktop",options:[{label:l("Cover"),id:"cover",type:"imageUpload",disabled:n,config:{pointer:p,edit:"desktop"===t}},{id:"coverZoom",label:l("Zoom"),type:"slider",disabled:n,config:{min:100,max:300,units:[{value:"%",title:"%"}]}}]},{id:"tabCurrentElementAdvanced",label:l("Advanced"),options:[{id:"showTitle",label:l("Title"),type:"switch",devices:"desktop",disabled:n},{id:"showCurrentTime",label:l("Time"),type:"switch",devices:"desktop",disabled:n},{id:"showDurationTime",label:l("Duration"),type:"switch",devices:"desktop",disabled:n},{id:"showProgressBarTrack",label:l("Progress"),type:"switch",devices:"desktop",disabled:n},{id:"showProgressBarVolume",label:l("Volume"),type:"switch",devices:"desktop",disabled:n},{id:"caption",label:l("Captions (CC)"),type:"fileUpload",devices:"desktop",disabled:n,acceptedExtensions:["vtt"],helper:{content:l("Upload a .vtt file with captions for your video")}}]}]}]},{id:"popoverTypography",type:"popover",config:{icon:"nc-font",size:"desktop"===t?"large":"auto",title:l("Typography")},roles:["admin"],position:90,disabled:"on"!==r("showCurrentTime")&&"on"!==r("showDurationTime"),options:[{id:"",type:"typography",disabled:n,config:{fontFamily:"desktop"===t}}]}]},e6=()=>{let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarCurrentElement",type:"popover",devices:"desktop",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"filters",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o],selector:"{{WRAPPER}}:hover .brz-ui-ed-iframe"}]}]}]}]};function e9({component:e}){let{t,utils:{stateMode:{NORMAL:o,HOVER:l},getEnabledLinkOptions:a}}=s.g.Brizy,{linkUpload:i}=a(e.getGlobalConfig());return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"filters",label:t("Filters"),options:[{id:"",type:"filters",states:[o,l]}]}]}]},{id:"toolbarLink",type:"popover",options:[{id:"linkType",type:"tabs",config:{saveTab:!0},tabs:[{id:"upload",label:t("File"),options:[{id:"linkUpload",label:t("File"),type:"fileUpload",disabled:!i}]}]}]},{id:"toolbarSettings",type:"popover",config:{icon:"nc-cog",title:t("Settings")},position:110,devices:"desktop",options:[{id:"grid",type:"grid",config:{separator:!0},columns:[{id:"grid-settings",width:50,options:[{id:"styles",type:"sidebarTabsButton",config:{text:t("Styling"),icon:"nc-cog",tabId:"styles"}}]}]}]}]}let e8=({component:e})=>{let{t,utils:{stateMode:{NORMAL:o,HOVER:l},getEnabledLinkOptions:a}}=s.g.Brizy,{linkUpload:i}=a(e.getGlobalConfig());return[{id:"toolbarMedia",type:"popover",options:[{id:"tabsMedia",type:"tabs",tabs:[{id:"tabFilters",label:t("Filters"),options:[{id:"",type:"filters",states:[o,l]}]}]}]},{id:"toolbarLink",type:"popover",devices:"responsive",options:[{id:"linkType",type:"tabs",config:{saveTab:!0},tabs:[{id:"upload",label:t("File"),options:[{id:"linkUpload",label:t("File"),type:"fileUpload",disabled:!i}]}]}]}]};function te(){let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"filters",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o]}]}]}]}]}function tt(){let{t:e}=s.g.Brizy;return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"filters",label:e("Filters"),options:[{id:"",type:"filters"}]}]}]}]}function ts(){let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"filters",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o]}]}]}]}]}function to(){let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"filters",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o]}]}]}]}]}function tl(){let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarCurrentElement",type:"popover",options:[{id:"tabsCurrentElement",type:"tabs",tabs:[{id:"filters",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o]}]}]}]}]}function ta(){let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarMedia",type:"popover",options:[{id:"tabsMedia",type:"tabs",tabs:[{id:"tabFilters",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o]}]}]}]},{id:"advancedSettings",type:"advancedSettings",devices:"desktop",roles:["admin"],position:110,title:e("Settings")}]}let ti=()=>{let{t:e,utils:{stateMode:{NORMAL:t,HOVER:o}}}=s.g.Brizy;return[{id:"toolbarMedia",type:"popover",options:[{id:"tabsMedia",type:"tabs",tabs:[{id:"tabFilters",label:e("Filters"),options:[{id:"",type:"filters",states:[t,o]}]}]}]}]};function tr({component:e}){let{t,utils:{getEnabledLinkOptions:o}}=s.g.Brizy,{linkUpload:l}=o(e.getGlobalConfig());return[{id:"toolbarLink",type:"popover",options:[{id:"linkType",type:"tabs",config:{saveTab:!0},tabs:[{id:"upload",label:t("File"),options:[{id:"linkUpload",label:t("File"),type:"fileUpload",disabled:!l}]}]}]}]}function tn({component:e}){let{t,utils:{getEnabledLinkOptions:o}}=s.g.Brizy,{linkUpload:l}=o(e.getGlobalConfig());return[{id:"toolbarLink",type:"popover",options:[{id:"linkType",type:"tabs",config:{saveTab:!0},tabs:[{id:"upload",label:t("File"),options:[{id:"linkUpload",label:t("File"),type:"fileUpload",disabled:!l}]}]}]}]}function tp({component:e}){let{t,utils:{getEnabledLinkOptions:o}}=s.g.Brizy,{linkUpload:l}=o(e.getGlobalConfig());return[{id:"toolbarLink",type:"popover",options:[{id:"linkType",type:"tabs",config:{saveTab:!0},tabs:[{id:"upload",label:t("File"),options:[{id:"linkUpload",label:t("File"),type:"fileUpload",disabled:!l}]}]}]}]}function td(){return[]}let tc=s.g.Brizy;for(let[e,t]of Object.entries({Button:Z,Icon:q,Image:J,Video:K,Audio:N,Map:Q,Column:X,Row:ee,SectionItem:et,StoryItem:es,SectionFooter:eo,SectionHeaderItem:el,SectionHeaderStickyItem:ea,SectionPopup:ei,SectionPopup2:er,Lottie:en,PostTitle:ep,PostExcerpt:ed,WPSidebar:ec}))tc.addFilter(`toolbarItemsExtend_${e}`,()=>t);for(let[e,t]of Object.entries({AccordionParent:l,Button:n,Column:c,Countdown:g,Countdown2:b,Counter:y,EmbedCode:m,FormParent:z,Icon:v,IconTextParent:C,Image:h,Line:f,Map:T,ProgressBar:k,RichText:B,Row:A,SectionFooter:w,SectionHeaderItem:I,SectionHeaderStickyItem:M,SectionItem:$,StoryItem:F,SectionPopup:E,SectionPopup2:P,SoundCloud:Y,TabsParent:O,Video:R,Audio:r,TableParent:x,AnimatedHeadline:i,Alert:a,Calendly:p,TableOfContents:U,Price:o,Paypal:_,EcwidPrice:u,EcwidAddToCart:S,Wrapper:W,Cloneable:d,WPCustomShortcode:G,WPSidebar:L,WOOCategories:j,WOOProducts:H,WOOProductPage:V,WOOPages:D}))tc.addFilter(`sidebarItemsExtend_${e}`,()=>t)})();
